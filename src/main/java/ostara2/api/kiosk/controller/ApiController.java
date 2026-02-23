@@ -10,7 +10,7 @@ import java.sql.SQLException;
 import java.util.*;
 
 @RestController
-@RequestMapping("/api")
+@RequestMapping("/api-kiosk")
 @RequiredArgsConstructor
 public class ApiController {
 
